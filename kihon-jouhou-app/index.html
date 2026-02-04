@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kihon Jouhou Study</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/exam.css">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75' font-weight='bold'>📚</text></svg>">
+</head>
+<body>
+    <header>
+        <h1>基本情報 学習アプリ</h1>
+        <nav>
+            <button id="mockTestBtn" class="active">模擬試験</button>
+            <button id="materialsBtn">教材一覧</button>
+            <button id="pastMaterialsBtn">過去問</button>
+        </nav>
+        <button id="themeToggle" class="theme-toggle" aria-label="ダークモード切替" title="ダークモード切替">🌙</button>
+    </header>
+
+    <main>
+        <section id="welcome">
+            <h2>基本情報技術者試験 学習アプリへようこそ</h2>
+            <p>効率的に学習を進めましょう！</p>
+        </section>
+
+
+
+        <section id="mockTestSection" class="hidden">
+            <h2>模擬試験</h2>
+            <div class="card">
+                <p>過去問からランダムに10問を抽出して模擬試験を行います。</p>
+                <hr />
+                <div id="quizContainer">
+                    <div class="d-flex gap-2">
+                        <button id="startMockTestBtn" class="btn btn-primary">模擬試験を開始</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="materialsSection" class="hidden">
+            <h2>教材一覧</h2>
+            <div class="card">
+                <ul id="materialsList">
+                    <!-- Materials will be loaded here by JavaScript -->
+                </ul>
+            </div>
+        </section>
+
+        <section id="pastMaterialsSection" class="hidden">
+            <h2>過去問</h2>
+            <div class="card">
+                <div id="pastMaterialsList">
+                    <!-- Past exam materials will be loaded here by JavaScript -->
+                    <p>過去問データはまだ追加されていません。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Kihon Jouhou Study App</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

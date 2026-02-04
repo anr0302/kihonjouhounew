@@ -1,0 +1,518 @@
+{
+  "id": "fe-2024-december-1",
+  "question": "令和6年度 12月 基本情報技術者 試験テストレット",
+  "description": "2024年12月 実施想定 テストレット",
+  "categories": ["テクノロジ系", "マネジメント系", "ストラテジ系"],
+  "timeLimit": 150,
+  "questionsCount": 60,
+  "year": 2024,
+  "season": "winter",
+  "isNew": true,
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "question": "数多くの数値の加算を行う場合、絶対値の小さなものから順番に計算するとよい。これは、どの誤差を抑制する方法を述べたものか。",
+      "answer": 3,
+      "explanation": "",
+      "options": ["アンダフロー", "打切り誤差", "けた落ち", "情報落ち"]
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "question": "7ビットの文字コードの先頭に1ビットの偶数パリティビットを付加するとき、文字コード 30, 3F, 7A にパリティビットを付加したものはどれか。ここで、文字コードは16進数で表している。",
+      "answer": 1,
+      "explanation": "",
+      "options": ["30, 3F, 7A", "30, 3F, FA", "B0, 3F, FA", "B0, BF, 7A"]
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "image": "../../past materials/2024_12/202412Q4.png",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "image": "../../past materials/2024_12/202412Q5.png",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q6",
+      "number": 6,
+      "image": "../../past materials/2024_12/202412Q6.png",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q7",
+      "number": 7,
+      "question": "あるプログラムモジュールが、複数のタスクの要求に応じて同時・並行的に実行可能である場合、この性質を何というか。",
+      "answer": 1,
+      "explanation": "",
+      "options": ["再使用可能", "再入可能", "静的再配置可能", "動的再配置可能"]
+    },
+    {
+      "id": "q8",
+      "number": 8,
+      "question": "プロセッサの省電力技術の一つであるパワーゲーティングの説明として、適切なものはどれか。",
+      "answer": 2,
+      "explanation": "",
+      "options": [
+        "仕事量に応じて、プロセッサへ供給する電源電圧やクロック周波数を変える。",
+        "動作していない回路ブロックへのクロック供給を停止する。",
+        "動作していない回路ブロックへの電源供給を遮断する。",
+        "マルチコアプロセッサにおいて、使用しないコアの消費電力枠を、動作しているコアに割り当てる。"
+      ]
+    },
+    {
+      "id": "q9",
+      "number": 9,
+      "question": "アクセス時間の最も短い記憶装置はどれか。",
+      "answer": 1,
+      "explanation": "",
+      "options": ["CPUの2次キャッシュメモリ", "CPUのレジスタ", "磁気ディスク", "主記憶"]
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "question": "磁気ディスク装置の性能に関する記述のうち、適切なものはどれか。",
+      "answer": 0,
+      "explanation": "",
+      "options": [
+        "アクセス時間は、回転速度を上げるか位置決め時間を短縮すると短くなる。",
+        "アクセス時間は、処理装置の前処理時間、データ転送後の後処理時間も含む。",
+        "記憶容量は、トラック当たりの記憶容量と1シリンダ当たりのトラック数だけで決まる。",
+        "データ転送速度は、回転速度と回転待ち時間で決まる。"
+      ]
+    },
+    {
+      "id": "q11",
+      "number": 11,
+      "question": "分散処理システムに関する記述のうち、アクセス透過性を説明したものはどれか。",
+      "answer": 0,
+      "explanation": "",
+      "options": [
+        "遠隔地にある資源を、遠隔地での処理方式を知らなくても、手元にある資源と同じ操作で利用できる。",
+        "システムの運用及び管理をそれぞれの組織で個別に行うことによって、その組織の実態に合ったサービスを提供することができる。",
+        "集中して処理せずに、データの発生場所やサービスの要求場所で処理することによって、通信コストを削減できる。",
+        "対等な関係のコンピュータが複数あるので、一部が故障しても他のコンピュータによる処理が可能となり、システム全体の信頼性を向上させることができる。"
+      ]
+    },
+    {
+      "id": "q12",
+      "number": 12,
+      "question": "コンピュータシステムによって単位時間当たりに処理される仕事の量を表す用語はどれか。",
+      "answer": 0,
+      "explanation": "",
+      "options": ["スループット", "ターンアラウンドタイム", "タイムスライス", "レスポンスタイム"]
+    },
+    {
+      "id": "q13",
+      "number": 13,
+      "question": "出力待ちの印刷要求を、3台のプリンタ A~CのうちAから順に空いているプリンタに割り当てる。印刷時間が 5, 12, 4, 3, 10, 4 (分) の順である場合、印刷に要した時間が長い順にプリンタを並べたものはどれか。",
+      "answer": 1,
+      "explanation": "",
+      "options": ["A, B, C", "B, A, C", "B, C, A", "C, B, A"]
+    },
+    {
+      "id": "q14",
+      "number": 14,
+      "question": "ホワイトボックステストにおいて、プログラムの実行された部分の割合を測定するのに使うものはどれか。",
+      "answer": 3,
+      "explanation": "",
+      "options": ["アサーションチェッカ", "シミュレータ", "静的コード解析ツール", "テストカバレージ分析ツール"]
+    },
+    {
+      "id": "q15",
+      "number": 15,
+      "question": "Hadoop の説明はどれか。",
+      "answer": 3,
+      "explanation": "",
+      "options": [
+        "Java EE 仕様に準拠したアプリケーションサーバ",
+        "Linuxや Windows などの様々なプラットフォーム上で動作する Web サーバ",
+        "機能の豊富さが特徴のRDBMS",
+        "大規模なデータセットを分散処理するためのソフトウェアライブラリ"
+      ]
+    },
+    {
+      "id": "q16",
+      "number": 16,
+      "image": "../../past materials/2024_12/202412Q16.png",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q17",
+      "number": 17,
+      "question": "Web ページの設計の例のうち、アクセシビリティを高める観点から最も適切なものはどれか。",
+      "answer": 2,
+      "explanation": "",
+      "options": [
+        "音声を利用者に確実に聞かせるために、Web ページを表示すると同時に音声を自動的に再生する。",
+        "体裁の良いレイアウトにするために、表組みを用いる。",
+        "入力性が必須な項目は、色で強調するだけでなく、項目名の隣に\"(必須)\"などと明記する。",
+        "ハイパリンク先の内容が推測できるように、ハイパリンク画像のalt属性にリンク先のURLを付記する。"
+      ]
+    },
+    {
+      "id": "q18",
+      "number": 18,
+      "question": "関係データベースの主キー制約の条件として、キー値が重複していないことの他に、主キーを構成する列に必要な条件はどれか。",
+      "answer": 0,
+      "explanation": "",
+      "options": ["キー値が空でないこと", "構成する列が一つであること", "表の先頭に定義されている列であること", "別の表の候補キーとキー値が一致していること"]
+    },
+    {
+      "id": "q19",
+      "number": 19,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q20",
+      "number": 20,
+      "question": "埋込み SQL において、問合せによって得られた導出表を1行ずつ親プログラムに引き渡す操作と関係の深い字句はどれか。",
+      "answer": 0,
+      "explanation": "",
+      "options": ["CURSOR", "ORDER BY", "UNION", "UNIQUE"]
+    },
+    {
+      "id": "q21",
+      "number": 21,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q22",
+      "number": 22,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q23",
+      "number": 23,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q24",
+      "number": 24,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q25",
+      "number": 25,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q26",
+      "number": 26,
+      "image": "../../past materials/2024_12/202412Q26.png",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q27",
+      "number": 27,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q28",
+      "number": 28,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q29",
+      "number": 29,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q30",
+      "number": 30,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q31",
+      "number": 31,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q32",
+      "number": 32,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q33",
+      "number": 33,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q34",
+      "number": 34,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q35",
+      "number": 35,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q36",
+      "number": 36,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q37",
+      "number": 37,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q38",
+      "number": 38,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q39",
+      "number": 39,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q40",
+      "number": 40,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q41",
+      "number": 41,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q42",
+      "number": 42,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q43",
+      "number": 43,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q44",
+      "number": 44,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q45",
+      "number": 45,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q46",
+      "number": 46,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q47",
+      "number": 47,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q48",
+      "number": 48,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q49",
+      "number": 49,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q50",
+      "number": 50,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q51",
+      "number": 51,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q52",
+      "number": 52,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q53",
+      "number": 53,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q54",
+      "number": 54,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q55",
+      "number": 55,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q56",
+      "number": 56,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q57",
+      "number": 57,
+      "image": "../../past materials/2024_12/202412Q57.png",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q58",
+      "number": 58,
+      "image": "../../past materials/2024_12/202412Q58.png",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q59",
+      "number": 59,
+      "image": "../../past materials/2024_12/202412Q59.png",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    },
+    {
+      "id": "q60",
+      "number": 60,
+      "question": "※テキスト問題※",
+      "answer": 0,
+      "explanation": "",
+      "options": ["ア", "イ", "ウ", "エ"]
+    }
+  ]
+}

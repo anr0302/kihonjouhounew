@@ -1,0 +1,103 @@
+{
+  "id": "fe-2025-july-1",
+  "question": "令和7年度 7月 基本情報技術者 試験テストレット",
+  "description": "2025年7月 実施想定 テストレット",
+  "categories": ["テクノロジ系", "マネジメント系", "ストラテジ系"],
+  "timeLimit": 150,
+  "questionsCount": 60,
+  "year": 2025,
+  "season": "summer",
+  "isNew": true,
+  "questions": [
+    {
+      "id": "q1",
+      "number": 1,
+      "question": "",
+      "image": "../../past materials/2025_07/202507Q1.png",
+      "answer": 0,
+      "explanation": "制御装置は演算装置と記憶装置を制御し、コンピュータ全体のデータの流れを管理する中心的な装置である。",
+      "options": ["制御装置", "記憶装置", "演算装置", "入力装置"]
+    },
+    {
+      "id": "q2",
+      "number": 2,
+      "question": "",
+      "image": "../../past materials/2025_07/202507Q2.png",
+      "answer": 2,
+      "explanation": "IPv6のIPアドレスは128ビットで構成されており、IPv4の32ビットより大幅に拡張されている。",
+      "options": ["32ビット", "64ビット", "128ビット", "256ビット"]
+    },
+    {
+      "id": "q3",
+      "number": 3,
+      "question": "",
+      "image": "../../past materials/2025_07/202507Q3.png",
+      "answer": 1,
+      "explanation": "第1正規形とは、関係の中の全ての属性値が原子値（それ以上分割できない値）であることである。",
+      "options": ["主キーが存在すること", "全ての属性値が原子値であること", "関数従属性がないこと", "推移的関数従属性がないこと"]
+    },
+    {
+      "id": "q4",
+      "number": 4,
+      "question": "",
+      "image": "../../past materials/2025_07/202507Q4.png",
+      "answer": 3,
+      "explanation": "アジャイル開発は短い開発サイクルを繰り返し、要件変更に柔軟に対応することを特徴とする。",
+      "options": ["詳細な事前設計を重視する", "ウォータフォールモデルを基本とする", "一度に全機能を開発する", "短いサイクルで反復的に開発する"]
+    },
+    {
+      "id": "q5",
+      "number": 5,
+      "question": "",
+      "image": "../../past materials/2025_07/202507Q5.png",
+      "answer": 2,
+      "explanation": "情報セキュリティのCIAとは、機密性(Confidentiality)、完全性(Integrity)、可用性(Availability)のことで、コストは含まれない。",
+      "options": ["機密性", "完全性", "コスト", "可用性"]
+    },
+    {
+      "id": "q6",
+      "number": 6,
+      "question": "",
+      "image": "../../past materials/2025_07/202507Q6.png",
+      "answer": 1,
+      "explanation": "HTTPはアプリケーション層のプロトコルであり、TCP/IPモデルのアプリケーション層で動作する。",
+      "options": ["ネットワーク層", "アプリケーション層", "トランスポート層", "データリンク層"]
+    },
+    {
+      "id": "q7",
+      "number": 7,
+      "question": "",
+      "image": "../../past materials/2025_07/202507Q7.png",
+      "answer": 0,
+      "explanation": "PythonやJavaはソースコードを中間コードやバイトコードに変換し、実行時に解釈するため、中間言語に分類される。",
+      "options": ["中間言語", "機械語", "アセンブリ言語", "マクロ言語"]
+    },
+    {
+      "id": "q8",
+      "number": 8,
+      "question": "",
+      "image": "../../past materials/2025_07/202507Q8.png",
+      "answer": 2,
+      "explanation": "MIPS（Million Instructions Per Second）は1秒間に何百万個の命令を実行できるかを示す性能指標である。",
+      "options": ["MHz", "MB", "MIPS", "MS"]
+    },
+    {
+      "id": "q9",
+      "number": 9,
+      "question": "",
+      "image": "../../past materials/2025_07/202507Q9.png",
+      "answer": 3,
+      "explanation": "クリティカルパスとは、プロジェクト全体の工期に影響を与える一連の作業のことで、このパス上の作業が遅延するとプロジェクト全体が遅延する。",
+      "options": ["最もコストが高い作業経路", "最も人員が必要な作業経路", "最も品質が重要な作業経路", "全体の工期に影響する作業経路"]
+    },
+    {
+      "id": "q10",
+      "number": 10,
+      "question": "",
+      "image": "../../past materials/2025_07/202507Q10.png",
+      "answer": 1,
+      "explanation": "データマイニングは大量のデータから新しいパターンや知識を発見することを目的とする。",
+      "options": ["データのバックアップ", "データから新しいパターンの発見", "データの圧縮", "データの暗号化"]
+    }
+  ]
+}
